@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=TASA+Orbiter:wght@400..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    background: black;
+}
+
+body {
+    overflow-x: hidden;
+    height: 100vh;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    position: fixed;
+    width: 100%;
+    margin-top: 0;
+    z-index: 100;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    margin-right: 0;
+}
+
+nav a {
+    transition: 0.5s ease;
+    border-bottom: 30x solid ease;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 30px 50px 20px 20px;
+    font-size: 25px;
+}
+
+nav a:hover,nav a.active {
+    color: aqua;
+    border-bottom: 3px solid aqua;
+    color: aqua;
+    transform: scale(1.1);
+}
+
+.Logo {
+    font-size: 40px;
+    font-weight: bold;
+    font-family: 'Poppins', monospace;
+    color: white;
+    transition: 0.5 ease;
+    margin-left: 100px;
+    margin-top: 30px;
+    transition: 0.5s ease;
+}
+
+.Logo:hover {
+    transform: scale(1.1);
+}
+
+span {
+    color: aqua;
+}
